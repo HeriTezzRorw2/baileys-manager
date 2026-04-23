@@ -1,0 +1,20 @@
+{
+  "name": "baileys-manager",
+  "version": "1.0.0",
+  "description": "Baileys Version Manager by HeriKeyzenlocker",
+  "main": "index.js",
+  "bin": {
+    "baileys": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "update": "node index.js update",
+    "switch": "node index.js switch"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0"
+  },
+  "keywords": ["baileys", "whatsapp", "manager"],
+  "author": "HeriKeyzenlocker",
+  "license": "MIT"
+}
